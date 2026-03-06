@@ -3,18 +3,18 @@ import { BrowserRouter as Router, Routes, Route, BrowserRouter } from "react-rou
 import Navbar from './components/Navbar';
 import LandingPage from './pages/LandingPage';
 function App() {
-  return (
-    <BrowserRouter>
-      <div className="container">
-        <Navbar />
+return (
+<BrowserRouter>
+  <div className="container">
+    <Navbar />
 
-        <Routes>
-          <Route path="/" element={<LandingPage />} />
-        </Routes>
+    <Routes>
+      <Route path="/" element={<LandingPage />} />
+    </Routes>
 
-      </div>
-    </BrowserRouter>
-  );
+  </div>
+</BrowserRouter>
+);
 }
 
 

@@ -1,0 +1,50 @@
+@import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@300..700&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+.intro-section {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+}
+
+.left {
+    width: 50%;
+    line-height: 25px;
+}
+
+.right {
+    width: 50%;
+}
+
+.hero {
+    width: 656px;
+    height: 568px;
+}
+
+.welcome {
+    font-style: normal;
+    font-weight: 500;
+}
+
+.teamdesk {
+    color: #676EBD;
+    font-weight: 500;
+    font-family: "Fredoka", sans-serif;
+}
+
+.slogan {
+    font-style: normal;
+    font-weight: 500;
+}
+
+.sub-heading {
+    font-style: normal;
+    font-weight: 500;
+}
+
+.explanatory-pharagraph {
+    line-height: 25px;
+    font-size: 16px;
+    width: 492px;
+    text-align: justify;
+}
