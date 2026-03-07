@@ -1,6 +1,6 @@
 import "./LandingPage.css";
 import ellipse from "../assets/Ellipse.png";
-import heroImage from "../assets/Group 11.png";
+import heroImage from "../assets/desk.png";
 import shapesImg from "../assets/shapes.png";
 
 function LandingPage() {

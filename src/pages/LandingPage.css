@@ -30,7 +30,7 @@
     flex-direction: row;
     align-items: center;
     justify-content: center;
-    margin-top: clamp(15px, 2vw, 60px);
+    margin-top: clamp(14px, 2vw, 60px);
     padding: clamp(10px, 2vw, 60px);
     position: relative;
 }
@@ -51,8 +51,9 @@
 
 .hero {
     width: 100%;
-    max-width: 530px;
+    max-width: 450px;
     height: auto;
+    margin-left: 80px;
     transform: translateY(-30px);
     animation: heroDrop 1s ease forwards;
 }
@@ -66,11 +67,11 @@
     transition: transform 0.3s ease;
 }
 
-.welcome { font-weight: 600; font-size: clamp(18px, 2vw, 28px); }
-.teamdesk { color: #676EBD; font-weight: 600; font-family: "Fredoka", sans-serif; font-size: clamp(18px,2vw,28px); }
+.welcome { font-weight: 600; font-size: clamp(28px, vw, 28px); }
+.teamdesk { color: #64899E; font-weight: 600; font-family: "Fredoka", sans-serif; font-size: clamp(28px,2vw); }
 .slogan { font-weight: 400; font-size: clamp(14px, 1.5vw, 22px); }
 .sub-heading { font-weight: 400; font-size: clamp(12px, 1.3vw, 20px); }
-.explanatory-pharagraph { line-height: clamp(18px, 1.5vw, 28px); font-size: clamp(11px, 1.2vw, 16px); width: 100%; max-width: 480px; text-align: justify; margin-bottom: clamp(15px, 2vw, 40px); }
+.explanatory-pharagraph { line-height: clamp(14px, 1.5vw, 28px); font-size: clamp(9px, 1.2vw, 16px); width: 100%; max-width: 480px; text-align: justify; margin-bottom: clamp(14px, 2vw, 40px); }
 
 @media (max-width: 900px) {
     .intro-section { flex-direction: column; align-items: center; text-align: center; }
