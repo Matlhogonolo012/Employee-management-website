@@ -1,12 +1,14 @@
 @import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
 
+
 .container {
   max-width: 1200px;
   margin: 0 auto;
   padding: 0 100px;
   font-family: "Poppins", sans-serif;
-
+  box-sizing: border-box;
 }
+
 
 .btn {
   cursor: pointer;
@@ -19,9 +21,205 @@
   padding: 6px 18px;
   border: none;
   font-size: 14px;
+  transition: all 0.3s ease;
 }
-.btn:hover{
+
+.btn:hover {
   color: #676EBD;
   background: white;
   font-weight: 500;
+}
+
+
+.mobile-menu {
+  position: fixed;
+  top: 0;
+  right: -300px;
+  width: 260px;
+  height: 100vh;
+  background: white;
+  padding: 40px 25px;
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+  transition: 0.3s ease;
+  z-index: 1001;
+  box-shadow: -2px 0 10px rgba(0,0,0,0.1);
+  overflow-y: auto;
+}
+
+.mobile-menu.open {
+  right: 0;
+}
+
+
+.close-menu {
+  align-self: flex-start;
+  background: none;
+  border: none;
+  font-size: 22px;
+  cursor: pointer;
+}
+
+
+.mobile-menu ul {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  padding: 0;
+  margin: 0;
+}
+
+.mobile-menu a {
+  text-decoration: none;
+  color: black;
+  font-size: 16px;
+  transition: all 0.3s ease;
+}
+
+.mobile-menu a.active {
+  border-bottom: 3px solid #676EBD;
+  padding-bottom: 2px;
+}
+
+
+.mobile-buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+
+
+
+@media (max-width:927px) {
+  .container {
+    padding: 0 40px;
+  }
+
+  .btn {
+    width: 90px;
+    height: 40px;
+    font-size: 13px;
+    padding: 5px 14px;
+  }
+
+  .mobile-menu {
+    width: 240px;
+    padding: 30px 20px;
+    gap: 20px;
+  }
+
+  .mobile-menu a {
+    font-size: 15px;
+  }
+
+  .mobile-buttons button {
+    width: 100%;
+    font-size: 14px;
+    padding: 6px 12px;
+  }
+}
+
+
+@media (max-width:600px) {
+  .container {
+    padding: 0 20px;
+  }
+
+  .btn {
+    width: 80px;
+    height: 38px;
+    font-size: 12px;
+    padding: 5px 10px;
+  }
+
+  .mobile-menu {
+    width: 220px;
+    padding: 25px 15px;
+    gap: 15px;
+  }
+
+  .mobile-menu a {
+    font-size: 14px;
+  }
+
+  .mobile-buttons button {
+    width: 100%;
+    font-size: 13px;
+    padding: 5px 10px;
+  }
+}
+
+
+@media (max-width:350px) {
+  .container {
+    padding: 0 10px;
+  }
+
+  .btn {
+    width: 75px;
+    height: 35px;
+    font-size: 11px;
+    padding: 4px 8px;
+  }
+
+  .mobile-menu {
+    width: 200px;
+    padding: 20px 10px;
+  }
+
+  .mobile-menu a {
+    font-size: 13px;
+  }
+
+  .mobile-buttons button {
+    font-size: 12px;
+  }
+}
+
+
+@media (min-width:1600px) {
+  .container {
+    padding: 0 150px;
+  }
+
+  .btn {
+    width: 110px;
+    height: 50px;
+    font-size: 16px;
+    padding: 7px 20px;
+  }
+
+  .mobile-menu {
+    width: 280px;
+    padding: 45px 30px;
+  }
+
+  .mobile-menu a {
+    font-size: 17px;
+  }
+}
+
+@media (min-width:2000px) {
+  .container {
+    padding: 0 200px;
+  }
+
+  .btn {
+    width: 120px;
+    height: 55px;
+    font-size: 18px;
+    padding: 8px 22px;
+  }
+
+  .mobile-menu {
+    width: 300px;
+    padding: 50px 35px;
+  }
+
+  .mobile-menu a {
+    font-size: 18px;
+  }
 }

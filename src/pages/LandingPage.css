@@ -1,61 +1,189 @@
 @import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@300..700&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
 
 .ellipse {
-  position: absolute;
-  z-index: -1; 
-  pointer-events: none;
+    position: fixed;
+    z-index: -1;
+    pointer-events: none;
+    transition: all 0.3s ease;
 }
+
 .intro-section {
     display: flex;
     flex-direction: row;
     align-items: center;
     justify-content: center;
-    margin-top: 20px;
+    margin-top: clamp(15px, 2vw, 60px);
+    padding: clamp(10px, 2vw, 60px);
+    position: relative;
 }
 
 .left {
-    width: 50%;
-    line-height: 25px;
+    width: clamp(300px, 45%, 700px);
+    line-height: 1.5;
 }
 
 .right {
-    width: 50%;
+    width: clamp(300px, 50%, 800px);
+    display: flex;
+    justify-content: center;
+    align-items: center;
 }
 
 .hero {
-    width: 530px;
-    height: 370px;
+    width: 100%;
+    max-width: 530px;
+    height: auto;
 }
 
 .welcome {
     font-style: normal;
     font-weight: 600;
-    font-size: 28px;
+    font-size: clamp(18px, 2vw, 28px);
 }
 
 .teamdesk {
     color: #676EBD;
     font-weight: 600;
     font-family: "Fredoka", sans-serif;
-    font-size: 24px;
+    font-size: clamp(16px, 1.8vw, 24px);
 }
 
 .slogan {
     font-style: normal;
     font-weight: 400;
-    font-size: 22px;
+    font-size: clamp(14px, 1.5vw, 22px);
 }
 
 .sub-heading {
     font-style: normal;
     font-weight: 400;
-    font-size: 20px;
+    font-size: clamp(12px, 1.3vw, 20px);
 }
 
 .explanatory-pharagraph {
-    line-height: 25px;
-    font-size: 14px;
-    width: 480px;
+    line-height: clamp(18px, 1.5vw, 28px);
+    font-size: clamp(11px, 1.2vw, 16px);
+    width: 100%;
+    max-width: 480px;
     text-align: justify;
-    margin-bottom: 30px;
+    margin-bottom: clamp(15px, 2vw, 40px);
+}
+
+
+@media (min-width: 1920px) {
+    .intro-section {
+        margin-top: 5vw;
+        padding: 5vw 10vw;
+    }
+
+    .hero {
+        max-width: 650px;
+    }
+
+    .welcome {
+        font-size: 32px;
+    }
+
+    .teamdesk {
+        font-size: 28px;
+    }
+
+    .slogan {
+        font-size: 26px;
+    }
+
+    .sub-heading {
+        font-size: 22px;
+    }
+
+    .explanatory-pharagraph {
+        font-size: 18px;
+        line-height: 32px;
+    }
+}
+
+
+@media (max-width: 900px) {
+    .intro-section {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .left,
+    .right {
+        width: 100%;
+        padding: 0 clamp(10px, 5%, 40px);
+    }
+
+    .hero {
+        width: 80%;
+        margin-top: 30px;
+    }
+
+    .ellipse {
+        display: none;
+    }
+
+    .explanatory-pharagraph {
+        max-width: 500px;
+        margin-left: auto;
+        margin-right: auto;
+    }
+}
+
+
+@media (max-width: 600px) {
+    .hero {
+        width: 95%;
+    }
+
+    .welcome {
+        font-size: 20px;
+    }
+
+    .teamdesk {
+        font-size: 18px;
+    }
+
+    .slogan {
+        font-size: 16px;
+    }
+
+    .sub-heading {
+        font-size: 14px;
+    }
+
+    .explanatory-pharagraph {
+        font-size: 12px;
+        line-height: 20px;
+    }
+}
+
+
+@media (max-width: 400px) {
+    .hero {
+        width: 90%;
+    }
+
+    .welcome {
+        font-size: 18px;
+    }
+
+    .teamdesk {
+        font-size: 16px;
+    }
+
+    .slogan {
+        font-size: 14px;
+    }
+
+    .sub-heading {
+        font-size: 12px;
+    }
+
+    .explanatory-pharagraph {
+        font-size: 11px;
+        line-height: 18px;
+    }
 }
