@@ -16,7 +16,7 @@
     padding: 15px 40px;
     position: relative;
     z-index: 1000;
-    color: #676EBD;
+    color: #64899E;
 }
 
 .nav-links {
@@ -40,7 +40,7 @@
     bottom: -6px;
     width: 0%;
     height: 2px;
-    background: #676EBD;
+    background: #64899E;
     transition: width 0.3s ease;
 }
 
@@ -69,7 +69,7 @@
 }
 
 .signin:hover {
-    background: #676EBD;
+    background: #64899E;
     color: white;
 }
 
@@ -109,7 +109,7 @@
 }
 
 .mobile-menu a.active {
-    border-bottom: 2px solid #676EBD;
+    border-bottom: 2px solid #64899E;
 }
 
 .mobile-menu ul {
@@ -129,7 +129,7 @@
 }
 
 .mobile-menu a:hover {
-    color: #676EBD;
+    color: #64899E;
 }
 
 .mobile-buttons {
@@ -152,7 +152,7 @@
 }
 
 .mobile-buttons .signin:hover {
-    background: #676EBD;
+    background: #64899E;
     color: white;
 }
 
